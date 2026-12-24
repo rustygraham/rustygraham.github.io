@@ -407,6 +407,10 @@ html.graham-theme-dark .graham-theme-toggle {
   width: 100%;
 }
 
+.graham-home__gallery .graham-carousel__slides {
+  aspect-ratio: 16 / 9;
+}
+
 .graham-carousel__slide,
 .graham-carousel__slide.is-loaded {
   display: block;

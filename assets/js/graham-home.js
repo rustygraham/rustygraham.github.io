@@ -252,9 +252,11 @@
     }
 
     for (var j = 0; j < dots.length; j++) {
-      dots[j].addEventListener('click', function () {
-        showSlide(parseInt(this.getAttribute('data-slide'), 10));
-      });
+      (function (dotIndex) {
+        dots[dotIndex].addEventListener('click', function () {
+          showSlide(dotIndex);
+        });
+      }(j));
     }
 
     if (previousButton) {
