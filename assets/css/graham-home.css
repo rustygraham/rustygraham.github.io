@@ -393,6 +393,22 @@ html.graham-theme-dark .graham-theme-toggle {
   width: 100%;
 }
 
+.graham-video-frame--landscape-16x9 {
+  aspect-ratio: 16 / 9;
+}
+
+.graham-video-frame--portrait-3x4 {
+  aspect-ratio: 3 / 4;
+  margin: 0 auto;
+  max-width: min(100%, 486px, calc(76vh * 3 / 4));
+}
+
+.graham-video-frame--portrait-9x16 {
+  aspect-ratio: 9 / 16;
+  margin: 0 auto;
+  max-width: min(100%, 380px, calc(76vh * 9 / 16));
+}
+
 .graham-video-frame iframe {
   border: 0;
   display: block;
